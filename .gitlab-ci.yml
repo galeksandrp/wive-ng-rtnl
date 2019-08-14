@@ -3,7 +3,7 @@ image: galeksandrp/travistest:docker-wive-ng-rtnl-builder
 build:
   stage: build
   before_script:
-    - mkdir /opt
+    - mkdir /opt || true
     - mv "$CI_PROJECT_DIR" /opt/Wive-RTNL
     - cd /opt/Wive-RTNL
     - echo Mageia >> /etc/issue
